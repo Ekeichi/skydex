@@ -164,7 +164,7 @@ Three spectra that seemed to fit at low redshift were removed after inspection b
 
 ## Corrections to the earlier follow-ups
 - **Size.** Follow-up 2 compared the source with ten brighter stars. The new fits use both F158 exposures and faint sources. Two of 30 color-selected stars look at least as extended (p ≈ 0.10). Point sources, including a quasar without a visible host, are therefore still allowed, and r_e ≈ 0.05″ should not be quoted as a measured size.
-- **FeLoBAL quasars.** Follow-up 1 fixed the dust at one value for each template. With dust free, SDSS J150348.11+104251.4 fits at z ≈ 2.9 to 3.2 with χ² = 8.1. The range reflects uncertainty in that quasar's own redshift (1.35 to 1.50). The next unblended quasar has χ² = 19.0. About half of its χ² excess over the z ≈ 8 model comes from the single F087 measurement.
+- **FeLoBAL quasars.** Follow-up 1 fixed the dust at one value for each template. With dust free, SDSS J150348.11+104251.4 fits at z ≈ 2.9 to 3.2 with χ² = 8.1. The range reflects uncertainty in that quasar's own redshift (1.35 to 1.50). About half of its χ² excess over the z ≈ 8 model comes from the single F087 measurement. The next-best quasar without a blended star has χ² = 19.0.
 - **Brightness.** The two public versions of the F158 image come from the same exposures and differ by about 0.3 mag because they were made with different pipeline versions (1.0.2 and 1.2.0). At z ≈ 8.3 the source has M_UV between about −23.7 and −24.1.
 
 ## What remains uncertain
